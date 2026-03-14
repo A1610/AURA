@@ -1,0 +1,30 @@
+aurora/
+├── backend/
+│   ├── app/
+│   │   ├── main.py            # FastAPI entry
+│   │   ├── core/
+│   │   │   ├── config.py      # env, settings
+│   │   │   ├── security.py    # JWT, hashing
+│   │   │   └── logging.py
+│   │   ├── mcp/
+│   │   │   ├── server.py      # MCP core
+│   │   │   ├── context.py     # context manager
+│   │   │   ├── tool_registry.py
+│   │   │   └── protocol.py
+│   │   ├── agents/
+│   │   │   ├── planner.py
+│   │   │   ├── executor.py
+│   │   │   └── verifier.py
+│   │   ├── tools/
+│   │   │   ├── web.py
+│   │   │   ├── file.py
+│   │   │   └── memory.py
+│   │   ├── api/
+│   │   │   ├── auth.py
+│   │   │   └── tasks.py
+│   │   └── db/
+│   │       ├── session.py
+│   │       └── models.py
+│   └── requirements.txt
+├── frontend/   # later
+└── README.md

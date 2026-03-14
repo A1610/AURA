@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+pydantic
+requests
+python-dotenv
+beautifulsoup4==4.12.3
+requests==2.31.0
+passlib[bcrypt]
+python-jose[cryptography]
+sqlalchemy
+alembic
